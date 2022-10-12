@@ -6,10 +6,12 @@ Link to slides
 
 Go to https://gbif.org and search for your institution's name. 
 
-[Khatlon](https://gbif.org)
-[TNAS](https://gbif.org)
-[TNU](https://gbif.org)
-[TPU](https://gbif.org)
+Alternatively, use these links: 
+
+* [Khatlon](https://gbif.org)
+* [TNAS](https://gbif.org)
+* [TNU](https://gbif.org)
+* [TPU](https://gbif.org)
 
 ## I have seen some mistakes on the dataset page for my dataset. How do I correct this?
 
