@@ -2,7 +2,7 @@ These steps should be followed every week on Wednesdays and Thursdays from 13:00
 
 ## Step 1
 
-Take your laptop to a suitable location in the herbarium with a large table, and plug in the scanner. [How do I install the scanner?](somewhere)
+Take your laptop to a suitable location in the herbarium with a large table, and plug in the scanner. [How do I install the scanner?](https://github.com/gbif-norway/tajik/wiki/Scanner-software-installation)
 
 ## Step 2
 
