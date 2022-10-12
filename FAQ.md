@@ -1,4 +1,4 @@
-## Why should I publish specimens?
+## Why should I publish specimens?
 
 Link to slides
 
