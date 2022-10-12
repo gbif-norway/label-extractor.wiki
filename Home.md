@@ -18,23 +18,23 @@ Carefully take the first specimen on the pile, and attach a QR code sticker. [Wh
 
 Place the specimen (which now has a QR code sticker) on the scanner mat, and take a picture. Note the file save location. [How do I take a picture?](https://github.com/gbif-norway/tajik/wiki/Scanner-software-installation#software) [What scanner settings should I set?](https://github.com/gbif-norway/tajik/wiki/Scanner-software-installation#software)
 
-## Step 4
-
-Place the scanned specimen onto a new "Finished" pile. Repeat steps 2 - 4 until all specimens are photographed.
-
 ## Step 5
 
-Pack away your "Finished" pile of specimens carefully. Unplug the scanner from your laptop, and store the scanner carefully.
+Place the scanned specimen onto a new "Finished" pile. Repeat steps 3 - 5 until all specimens are photographed.
 
 ## Step 6
 
+Pack away your "Finished" pile of specimens carefully. Unplug the scanner from your laptop, and store the scanner carefully.
+
+## Step 7
+
 Move your laptop to your office or any location where you have internet access. 
 
-## Step 7 
+## Step 8
 
 Open [https://bit.ly/cesp-tajik](https://storage.gbif-no.sigma2.no/minio/tajik-img-processing/). Log in using the username 'tajik-upload' and 
 
-## Step 8 
+## Step 9
 
 Select the correct folder for your institution. Create a folder, name it according to the genus you have images for, e.g. "Vulpia". Keep this folder open, and then drag and drop your images into the folder. Wait until the images have all loaded before closing your browser, or navigating away.
 
