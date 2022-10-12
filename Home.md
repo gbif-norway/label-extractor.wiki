@@ -12,11 +12,11 @@ Take out a number of specimens - between 50 and 200 - from the same genus from y
 
 ## Step 3
 
-Carefully take the first specimen on the pile, and attach a QR code sticker. [Where do I get QR code stickers?](somewhere) [Why do we need QR codes on our specimens?](somewhere) [What are UUIDs?](somewhere)
+Carefully take the first specimen on the pile, and attach a QR code sticker. [Where do I get QR code stickers?](https://github.com/gbif-norway/tajik/wiki/QR-codes-and-UUIDs). [Why do we need QR codes on our specimens?](https://github.com/gbif-norway/tajik/wiki/QR-codes-and-UUIDs). [What are UUIDs?](https://github.com/gbif-norway/tajik/wiki/QR-codes-and-UUIDs)
 
 ## Step 4
 
-Place the specimen (which now has a QR code sticker) on the scanner mat, and take a picture. Note the file save location. How do I take a picture? What settings should I check?
+Place the specimen (which now has a QR code sticker) on the scanner mat, and take a picture. Note the file save location. [How do I take a picture?](https://github.com/gbif-norway/tajik/wiki/Scanner-software-installation#software) [What scanner settings should I set?](https://github.com/gbif-norway/tajik/wiki/Scanner-software-installation#software)
 
 ## Step 4
 
