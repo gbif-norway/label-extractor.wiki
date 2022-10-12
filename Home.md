@@ -28,13 +28,9 @@ Pack away your "Finished" pile of specimens carefully. Unplug the scanner from y
 
 ## Step 7
 
-Move your laptop to your office or any location where you have internet access. 
+Move your laptop to your office or any location where you have internet access. Open [https://bit.ly/cesp-tajik](https://storage.gbif-no.sigma2.no/minio/tajik-img-processing/). Log in using the username 'tajik-upload' and 
 
 ## Step 8
-
-Open [https://bit.ly/cesp-tajik](https://storage.gbif-no.sigma2.no/minio/tajik-img-processing/). Log in using the username 'tajik-upload' and 
-
-## Step 9
 
 Select the correct folder for your institution. Create a folder, name it according to the genus you have images for, e.g. "Vulpia". Keep this folder open, and then drag and drop your images into the folder. Wait until the images have all loaded before closing your browser, or navigating away.
 
