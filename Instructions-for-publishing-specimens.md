@@ -41,28 +41,3 @@ Select the correct folder for your institution. Create a folder, name it accordi
 You have now completed the publication process. 
 
 We have a script which processes the images, renames them and moves them to a different your location. If you refresh the folder, you will see your images disappearing. When there is a problem with the image, we do not move it but keep in the folder to investigate. Please do not upload the same images twice if they seem to "disappear" from your folder.
-
-## FAQ
-
-### Why should I publish specimens?
-
-Link to slides
-
-### How do I see my institution's specimens? 
-
-Go to https://gbif.org and search for your institution's name. 
-
-[Khatlon](https://gbif.org)
-[TNAS](https://gbif.org)
-[TNU](https://gbif.org)
-[TPU](https://gbif.org)
-
-### I have seen some mistakes on the dataset page for my dataset. How do I correct this?
-
-Go to the IPT, log in and ... 
-
-### My collection contains sensitive species. Should we publish these?
-
-Your concerns are shared by many herbaria and museums around the world. GBIF has released a set of guidelines for publishing sensitive data https://docs.gbif.org/sensitive-species-best-practices/master/en/. 
-
-We have a checklist published of sensitive species of Tajikistan. When we upload these, our script matches .... actually what should we do?
