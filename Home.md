@@ -1,1 +1,1 @@
-Empty wiki
+See https://gbif-norway.github.io/tajik-docs/
